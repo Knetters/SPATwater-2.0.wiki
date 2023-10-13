@@ -12,7 +12,7 @@
 
 5. [Testen](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/5.Testen)
 
-6. [Kampvuursessie](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/Kampvuursessie)
+6. [Kampvuursessie](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/6.Kampvuursessie)
 
 7. [Feedback](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/7.Feedback)
 
